@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pro Board - Legal Documents</title>
+    <title>Pro Board - Appointment management for service professionals</title>
     <meta property="og:site_name" content="Pro Board">
     <meta name="application-name" content="Pro Board">
-    <meta name="description" content="Pro Board - Professional appointment management application">
+    <meta name="description" content="Pro Board is an iPhone app for salons, therapists and other appointment-based professionals: calendar, clients, payments, receipts and team management.">
     <style>
         * {
             margin: 0;
@@ -19,12 +19,9 @@
             color: #333;
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
         }
         .container {
-            max-width: 600px;
+            max-width: 760px;
             margin: 0 auto;
             padding: 40px 20px;
         }
@@ -100,6 +97,30 @@
             color: #667eea;
             text-decoration: none;
         }
+        .section {
+            text-align: left;
+            margin: 0 0 32px;
+        }
+        .section h2 {
+            font-size: 1.3em;
+            color: #764ba2;
+            margin-bottom: 12px;
+        }
+        .section p {
+            margin-bottom: 12px;
+        }
+        .section ul {
+            margin: 0 0 12px 22px;
+        }
+        .section li {
+            margin-bottom: 6px;
+        }
+        .note {
+            background: #f0f0ff;
+            border-left: 4px solid #667eea;
+            border-radius: 10px;
+            padding: 14px 18px;
+        }
         @media (max-width: 500px) {
             .card {
                 padding: 30px 20px;
@@ -118,14 +139,43 @@
         <div class="card">
             <div class="logo">📋</div>
             <h1>Pro Board</h1>
-            <p class="tagline">Professional appointment management</p>
+            <p class="tagline">Appointment management for service professionals</p>
+
+            <div class="section">
+                <h2>What Pro Board does</h2>
+                <p>Pro Board is an iPhone app for people who work by appointment: beauty salons, hairdressers, massage and physiotherapy practices, and other service businesses. It keeps the whole working day in one place.</p>
+                <ul>
+                    <li><strong>Calendar:</strong> day, week and month views; create, move and cancel appointments.</li>
+                    <li><strong>Clients:</strong> client records with contact details, notes and appointment history.</li>
+                    <li><strong>Services and prices:</strong> your own list of services, durations and prices.</li>
+                    <li><strong>Payments and receipts:</strong> record payments, discounts and tips, and generate PDF receipts.</li>
+                    <li><strong>Dashboard:</strong> revenue and activity statistics.</li>
+                    <li><strong>Team:</strong> invite staff with a code and decide what each role can see and do.</li>
+                </ul>
+                <p>Pro Board is available in English, French and Hebrew. After a 7-day free trial, creating and editing require a monthly or yearly subscription.</p>
+            </div>
+
+            <div class="section">
+                <h2>How Pro Board uses your Google account</h2>
+                <p><strong>Signing in with Google.</strong> If you choose "Continue with Google", Pro Board receives your name and email address and uses them only to create and identify your Pro Board account. You can also sign in with Apple or with an email address.</p>
+                <p><strong>Google Calendar (optional).</strong> If you connect Google Calendar, Pro Board asks for permission to view and edit the events on your calendars. It uses this permission on your primary calendar only, for two things:</p>
+                <ul>
+                    <li><strong>Showing your existing events</strong> next to your Pro Board appointments, so that you can see when you are busy and avoid double bookings.</li>
+                    <li><strong>Keeping your appointments in your calendar:</strong> when you create, change or delete an appointment in Pro Board, the app creates, updates or deletes the matching event in your Google Calendar.</li>
+                </ul>
+                <div class="note">
+                    <p>Your Google Calendar events are read on your iPhone to be displayed; they are not copied to our servers. The only thing Pro Board stores is the identifier of the events it created itself, so that it can update or delete them later.</p>
+                    <p>Pro Board does not sell Google user data, does not use it for advertising, does not share it with third parties, and does not use it to develop or train artificial intelligence models.</p>
+                    <p style="margin-bottom: 0;">You can disconnect Google Calendar at any time in the app (Settings → Google Calendar → Disconnect) or from your <a href="https://myaccount.google.com/permissions">Google Account permissions</a>.</p>
+                </div>
+            </div>
 
             <div class="links">
                 <a href="privacy-policy.html" class="link-card privacy">
                     <span class="link-icon">🔒</span>
                     <div class="link-text">
                         <div class="link-title">Privacy Policy</div>
-                        <div class="link-desc">How we protect your data</div>
+                        <div class="link-desc">What data we collect and how we protect it</div>
                     </div>
                 </a>
 
@@ -139,7 +189,7 @@
             </div>
 
             <div class="footer">
-                <p>© 2024 Pro Board</p>
+                <p>© 2026 Pro Board</p>
                 <p><a href="mailto:music.music.music.music+proboard@gmail.com">Contact us</a></p>
             </div>
         </div>
